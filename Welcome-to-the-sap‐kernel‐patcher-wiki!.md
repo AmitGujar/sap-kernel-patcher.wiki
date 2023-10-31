@@ -1,5 +1,3 @@
-# Welcome to the sap-kernel-patcher wiki!
-
 ## Requirements
 * Inventory configured for remote sap server.
 * Root access of remote server.
